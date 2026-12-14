@@ -49,5 +49,5 @@ If PowerShell blocks activation, run venv\Scripts\python.exe app.py instead. To 
 
 Creator: Ibtihaj Khan, Roll# 068-24F-BsAI.
 Sabih Asif, Roll# 100-24F-BsAI
-
+Syed Muzammil Mehdi Abidi(24F-AI-072)
 
