@@ -34,7 +34,9 @@ Setup and Run Instruction:
 In order to run this program u will need Windows 10 or later and Python 3.12 or newer with Tkinter. No GPU is needed. From the project folder we execute following commands in order:
 
 python -m venv venv venv\Scripts\activate
+
 pip install pandas numpy scikit-learn scipy matplotlib seaborn
+
 python app.py
 
 If PowerShell blocks activation, run venv\Scripts\python.exe app.py instead. To use the app: 
